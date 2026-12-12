@@ -18,3 +18,6 @@ home = ['html', 'resume']
 
 [sitemap]
 changeFreq = 'monthly'
+
+[minify]
+disableJSON = true
