@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{ $resume := hugo.Data.resume }}
+<a class="skip" href="#content">Skip to content</a>
+<div class="layout">
+  {{ partial "sidebar.html" $resume }}
+  <main id="content" class="content">
+    {{ partial "about.html" $resume }}
+    {{ partial "experience.html" $resume }}
+    {{ partial "projects.html" $resume }}
+    {{ partial "skills.html" $resume }}
+    {{ partial "education.html" $resume }}
+    {{ partial "footer.html" . }}
+  </main>
+</div>
+{{ end }}

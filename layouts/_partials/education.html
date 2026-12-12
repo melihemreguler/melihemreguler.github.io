@@ -1,0 +1,27 @@
+<section id="education" class="section" aria-labelledby="education-title">
+  {{ partial "section-header.html" (dict "id" "education" "title" "Education") }}
+  <ol class="timeline">
+    {{ range .education }}
+    <li class="entry">
+      <p class="entry-date">{{ .startDate }} → {{ .endDate }}</p>
+      <div class="entry-body">
+        <h3 class="entry-title">{{ .studyType }} {{ .area }} · {{ .institution }}</h3>
+        <p class="entry-meta">GPA {{ .score }}</p>
+      </div>
+    </li>
+    {{ end }}
+    {{ range .volunteer }}
+    <li class="entry">
+      <p class="entry-date">{{ .startDate }} → {{ .endDate }}</p>
+      <div class="entry-body">
+        <h3 class="entry-title">{{ .position }} · {{ .organization }}</h3>
+        <ul class="highlights">
+          {{ range .highlights }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</section>

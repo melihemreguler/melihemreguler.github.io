@@ -1,0 +1,24 @@
+baseURL = 'https://melihemre.dev/'
+locale = 'en'
+title = 'Melih Emre Güler — Backend developer'
+disableKinds = ['taxonomy', 'term', 'rss']
+enableRobotsTXT = true
+
+[params]
+description = 'Backend developer with 3+ years of experience building event-driven Java and Spring Boot services on Kafka and RabbitMQ.'
+tagline = 'I build event-driven Java and Spring Boot services on Kafka, with a focus on reliability, performance and scale.'
+
+[outputFormats.resume]
+mediaType = 'application/json'
+baseName = 'resume'
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = ['html', 'resume']
+
+[sitemap]
+changeFreq = 'monthly'
+
+[minify]
+disableJSON = true

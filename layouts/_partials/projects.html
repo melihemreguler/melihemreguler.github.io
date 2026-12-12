@@ -1,0 +1,38 @@
+<section id="projects" class="section" aria-labelledby="projects-title">
+  {{ partial "section-header.html" (dict "id" "projects" "title" "Projects") }}
+  <div class="cards">
+    {{ range .projects }}
+    {{ if .featured }}
+    <article class="card">
+      <div class="card-head">
+        <h3 class="card-title">
+          {{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}
+        </h3>
+        <p class="card-date">{{ .startDate }}{{ with .endDate }} – {{ . }}{{ end }}</p>
+      </div>
+      <dl class="card-facts">
+        <dt>problem</dt>
+        <dd>{{ .problem }}</dd>
+        <dt>design</dt>
+        <dd>{{ .design }}</dd>
+        <dt>result</dt>
+        <dd>{{ .result }}</dd>
+      </dl>
+      <p class="tags">{{ delimit .keywords " · " }}</p>
+    </article>
+    {{ end }}
+    {{ end }}
+  </div>
+  <h3 class="subhead">Earlier projects</h3>
+  <ul class="earlier">
+    {{ range .projects }}
+    {{ if not .featured }}
+    <li>
+      <a href="{{ .url }}">{{ .name }}</a>
+      <span class="earlier-stack">{{ delimit .keywords ", " }}</span>
+      <span class="earlier-year">{{ .startDate }}</span>
+    </li>
+    {{ end }}
+    {{ end }}
+  </ul>
+</section>

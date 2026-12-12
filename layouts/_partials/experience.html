@@ -1,0 +1,19 @@
+<section id="experience" class="section" aria-labelledby="experience-title">
+  {{ partial "section-header.html" (dict "id" "experience" "title" "Experience") }}
+  <ol class="timeline">
+    {{ range .work }}
+    <li class="entry">
+      <p class="entry-date">{{ .startDate }} → {{ .endDate | default "now" }}</p>
+      <div class="entry-body">
+        <h3 class="entry-title">{{ .position }} · {{ .name }}</h3>
+        <p class="entry-meta">{{ .description }} · {{ .location }}</p>
+        <ul class="highlights">
+          {{ range .highlights }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</section>
