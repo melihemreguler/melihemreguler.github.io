@@ -1,0 +1,11 @@
+<section id="skills" class="section" aria-labelledby="skills-title">
+  {{ partial "section-header.html" (dict "id" "skills" "title" "Skills") }}
+  <dl class="skills">
+    {{ range .skills }}
+    <div class="skill">
+      <dt>{{ .name }}</dt>
+      <dd>{{ delimit .keywords ", " }}</dd>
+    </div>
+    {{ end }}
+  </dl>
+</section>

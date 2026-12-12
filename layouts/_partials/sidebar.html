@@ -1,0 +1,23 @@
+{{ $basics := .basics }}
+<header class="sidebar">
+  <h1 class="name">{{ $basics.name }}</h1>
+  <p class="role">{{ lower $basics.label }}</p>
+  <p class="tagline">{{ site.Params.tagline }}</p>
+  <p class="location">{{ $basics.location.city }}, {{ $basics.location.countryCode }}</p>
+  <a class="curl" href="{{ "resume.json" | relURL }}"><span class="prompt">$</span>curl {{ "resume.json" | absURL }}</a>
+  <nav class="nav" aria-label="Sections">
+    <ol>
+      <li><a href="#about">/about</a></li>
+      <li><a href="#experience">/experience</a></li>
+      <li><a href="#projects">/projects</a></li>
+      <li><a href="#skills">/skills</a></li>
+      <li><a href="#education">/education</a></li>
+    </ol>
+  </nav>
+  <ul class="links">
+    {{ range $basics.profiles }}
+    <li><a href="{{ .url }}" aria-label="{{ .network }}" title="{{ .network }}">{{ partial "icon.html" (lower .network) }}</a></li>
+    {{ end }}
+    <li><a href="mailto:{{ $basics.email }}" aria-label="Email" title="Email">{{ partial "icon.html" "email" }}</a></li>
+  </ul>
+</header>
