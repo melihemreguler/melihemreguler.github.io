@@ -120,7 +120,7 @@ a:hover {
   color: var(--text-subtle);
 }
 
-.curl {
+.command {
   display: block;
   margin: 24px 0 0;
   padding: 8px 12px;
@@ -132,7 +132,11 @@ a:hover {
   overflow-wrap: anywhere;
 }
 
-.curl:hover {
+.filename {
+  white-space: nowrap;
+}
+
+.command:hover {
   border-color: var(--accent);
   text-decoration: none;
 }
