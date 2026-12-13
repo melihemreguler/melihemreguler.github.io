@@ -4,7 +4,7 @@
   <p class="role">{{ lower $basics.label }}</p>
   <p class="tagline">{{ site.Params.tagline }}</p>
   <p class="location">{{ $basics.location.city }}, {{ $basics.location.countryCode }}</p>
-  <a class="curl" href="{{ "resume.json" | relURL }}"><span class="prompt">$</span>curl {{ "resume.json" | absURL }}</a>
+  <a class="command" href="{{ "cv/melih-emre-guler-cv.pdf" | relURL }}"><span class="prompt">$</span>wget {{ "cv/" | absURL }}<wbr><span class="filename">melih-emre-guler-cv.pdf</span></a>
   <nav class="nav" aria-label="Sections">
     <ol>
       <li><a href="#about">/about</a></li>
@@ -19,6 +19,6 @@
     <li><a href="{{ .url }}" aria-label="{{ .network }}" title="{{ .network }}">{{ partial "icon.html" (lower .network) }}</a></li>
     {{ end }}
     <li><a href="mailto:{{ $basics.email }}" aria-label="Email" title="Email">{{ partial "icon.html" "email" }}</a></li>
-    <li><a href="{{ "cv/melih-emre-guler-cv.pdf" | relURL }}" aria-label="Resume (PDF)" title="Resume (PDF)">{{ partial "icon.html" "resume" }}</a></li>
+    <li><a href="{{ "resume.json" | relURL }}" aria-label="Resume (JSON)" title="Resume (JSON)">{{ partial "icon.html" "json" }}</a></li>
   </ul>
 </header>
