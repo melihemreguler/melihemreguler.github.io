@@ -28,7 +28,7 @@
     {{ range .projects }}
     {{ if not .featured }}
     <li>
-      <a href="{{ .url }}">{{ .name }}</a>
+      {{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}
       <span class="earlier-stack">{{ delimit .keywords ", " }}</span>
       <span class="earlier-year">{{ .startDate }}</span>
     </li>

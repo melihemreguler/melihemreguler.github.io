@@ -5,8 +5,8 @@ disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
 
 [params]
-description = 'Backend developer with 3+ years of experience building event-driven Java and Spring Boot services on Kafka and RabbitMQ.'
-tagline = 'I build event-driven Java and Spring Boot services on Kafka, with a focus on reliability, performance and scale.'
+description = 'Backend developer with 3+ years of experience building event-driven services in Java/Spring Boot and Go on Kafka and RabbitMQ.'
+tagline = 'I build event-driven services in Java/Spring Boot and Go on Kafka, with a focus on reliability, performance and scale.'
 
 [outputFormats.resume]
 mediaType = 'application/json'

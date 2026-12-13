@@ -255,6 +255,18 @@ a:hover {
   color: var(--text-muted);
 }
 
+.entry-summary {
+  margin: 10px 0 0;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.highlights strong {
+  font-weight: 600;
+  color: var(--text);
+}
+
 .highlights {
   margin: 12px 0 0;
   padding-left: 18px;

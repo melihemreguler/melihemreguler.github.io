@@ -7,9 +7,12 @@
       <div class="entry-body">
         <h3 class="entry-title">{{ .position }} · {{ .name }}</h3>
         <p class="entry-meta">{{ .description }} · {{ .location }}</p>
+        {{ with .summary }}
+        <p class="entry-summary">{{ . }}</p>
+        {{ end }}
         <ul class="highlights">
           {{ range .highlights }}
-          <li>{{ . }}</li>
+          <li>{{ . | markdownify }}</li>
           {{ end }}
         </ul>
       </div>
