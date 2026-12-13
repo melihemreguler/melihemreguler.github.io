@@ -30,6 +30,7 @@ layouts/home.resume.json      renders /resume.json
 layouts/_partials/            sidebar and sections
 assets/css/main.css           styles, light and dark theme
 static/CNAME                  custom domain
+static/cv/                    resume PDF (web version: no phone number, no references)
 .github/workflows/pages.yml   build and deploy
 ```
 
@@ -47,6 +48,10 @@ hugo --gc --minify       # builds into public/
 Edit `data/resume.yaml` and set `meta.lastModified`. Projects with
 `featured: true` show as cards with `problem`, `design` and `result`;
 the others are listed under Earlier projects.
+
+The PDF comes from the LaTeX resume on Overleaf. Set `\webversiontrue`,
+recompile, download the PDF, save it as
+`static/cv/melih-emre-guler-cv.pdf`, then set `\webversionfalse` again.
 
 ## Deploy
 

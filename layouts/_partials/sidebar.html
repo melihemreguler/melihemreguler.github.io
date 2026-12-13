@@ -19,5 +19,6 @@
     <li><a href="{{ .url }}" aria-label="{{ .network }}" title="{{ .network }}">{{ partial "icon.html" (lower .network) }}</a></li>
     {{ end }}
     <li><a href="mailto:{{ $basics.email }}" aria-label="Email" title="Email">{{ partial "icon.html" "email" }}</a></li>
+    <li><a href="{{ "cv/melih-emre-guler-cv.pdf" | relURL }}" aria-label="Resume (PDF)" title="Resume (PDF)">{{ partial "icon.html" "resume" }}</a></li>
   </ul>
 </header>
